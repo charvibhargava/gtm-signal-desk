@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTM signal desk</title>
+<meta name="claude:search" content="An interactive go-to-market dashboard on invented sample data. It cleans messy CRM files, scores and ranks accounts by buying signals, assigns them to sales reps, and shows quarter pace, forecast, deals at risk, channel results and a check of the scoring model. White with a green band and line charts. Also: revenue operations dashboard, lead scoring tool, sales pipeline report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="brand">GTM signal desk</p>
+  <nav aria-label="Views">
+    <a href="#overview">Overview</a><a href="#accounts">Accounts</a><a href="#channels">Channels</a><a href="#scoring">Scoring</a><a href="#data">Data</a>
+  </nav>
+  <label class="rep" id="repwrap">Rep <select id="rep"></select></label>
+</header>
+<p class="note" id="note">Loading the sample files…</p>
+
+<main id="main" hidden>
+  <section id="v-overview" hidden>
+    <div class="band">
+      <h1 id="o-title"></h1>
+      <p id="o-sub"></p>
+      <div class="plot"><svg id="pace" tabindex="0" role="img" aria-label="Won revenue against target pace this quarter. Use the left and right arrow keys to read each day."></svg></div>
+    </div>
+    <dl class="figures" id="figures"></dl>
+    <div class="cols">
+      <div><h2>Do these first</h2><ol class="todo" id="todo"></ol></div>
+      <div><h2>Where accounts stop</h2><p class="sub">Accounts that reached each step, and the share that came from the step before</p><div id="funnel" class="bars"></div></div>
+    </div>
+    <div class="block"><h2 id="risk-title"></h2><p class="sub">Open deals with a missing or late next step, a long silence, or a close date that has passed</p>
+      <table class="stack"><thead><tr><th>Account</th><th>Rep</th><th>Stage</th><th class="num">Value</th><th>What is wrong</th></tr></thead><tbody id="risks"></tbody></table>
+      <button id="risk-more" class="quiet" type="button"></button></div>
+  </section>
+
+  <section id="v-accounts" hidden>
+    <div class="block"><h1 id="a-title"></h1>
+      <p class="lead">Ranked by score. Accounts with an open deal, a win, or a recent loss are left out.</p>
+      <div class="filters">
+        <label>Search <input id="q" type="search" placeholder="Name, segment or signal" autocomplete="off"></label>
+        <label>Tier <select id="tier"><option value="">All tiers</option><option>A</option><option>B</option><option>C</option></select></label>
+        <label>Status <select id="status"><option value="">Any status</option><option>Late</option><option>Due</option><option>Contacted</option><option>Watch</option></select></label>
+      </div>
+      <table class="stack queue"><thead><tr><th>Account</th><th>Score</th><th>Why now</th><th>Rep</th><th>Status</th></tr></thead><tbody id="queue"></tbody></table>
+      <button id="more" class="quiet" type="button">Show 25 more</button></div>
+  </section>
+
+  <section id="v-channels" hidden>
+    <div class="block"><h1 id="c-title"></h1><p class="lead" id="c-sub"></p>
+      <div class="scroll"><table class="chan"><thead><tr><th class="name">Source</th><th>Spend</th><th>Win rate</th><th>Cost per win</th><th>Won per $1 spent</th></tr></thead><tbody id="chan"></tbody></table></div></div>
+    <div class="cols">
+      <div><h2>Where we win</h2><p class="sub">Win rate by segment and source, with deals closed in brackets. Fewer than 5 deals is too few to judge, so those are faded.</p><div class="scroll"><table class="heat" id="heat"></table></div></div>
+      <div><h2>Why we lose</h2><p class="sub" id="lost-sub"></p><div id="lost" class="bars"></div></div>
+    </div>
+  </section>
+
+  <section id="v-scoring" hidden>
+    <div class="block"><h1 id="s-title"></h1><p class="lead">Each closed deal is scored using only what was known on the day it opened. Move the controls and the check runs again.</p></div>
+    <div class="cols">
+      <form id="model" onsubmit="return false">
+        <h2>What counts</h2>
+        <label>Fit <output id="o-fit"></output><input type="range" id="w-fit" min="0" max="100" step="5"><small>Segment, size and booking software</small></label>
+        <label>Intent <output id="o-intent"></output><input type="range" id="w-intent" min="0" max="100" step="5"><small>Recent buying signals, fading with time</small></label>
+        <label>Engagement <output id="o-engagement"></output><input type="range" id="w-engagement" min="0" max="100" step="5"><small>Replies, calls and meetings</small></label>
+        <label>Tier A starts at <output id="o-A"></output><input type="range" id="t-A" min="30" max="90" step="1"></label>
+        <label>Tier B starts at <output id="o-B"></output><input type="range" id="t-B" min="10" max="85" step="1"></label>
+        <button type="button" id="reset" class="quiet">Reset to defaults</button>
+      </form>
+      <div><h2>Win rate by tier</h2><p class="sub" id="bt-sub"></p><div id="bt" class="bars tall"></div>
+        <h2>Today’s list with these settings</h2><p id="s-effect"></p>
+        <p class="caution"><b>Read this before trusting the chart.</b> The sample deals were generated with a link between score and winning, so this shows how to run the check. It is not proof that the score works on real customers.</p></div>
+    </div>
+    <div class="block"><h2>Signal points</h2><p class="sub">A signal loses half its points every half-life, so last week counts more than last quarter</p>
+      <table class="stack"><thead><tr><th>Signal</th><th class="num">Points on day one</th><th class="num">Half-life</th><th class="num">Seen in the sample</th></tr></thead><tbody id="sig"></tbody></table></div>
+  </section>
+
+  <section id="v-data" hidden>
+    <div class="block"><h1 id="d-title"></h1><p class="lead">Counted from the files each time the page loads.</p>
+      <ol class="flow" id="flow"></ol></div>
+    <div class="cols">
+      <div><h2>What was fixed or dropped</h2><table><tbody id="checks"></tbody></table></div>
+      <div><h2>Duplicates merged</h2><p class="sub">Matched on website, after removing https, www and page paths</p><div class="dupes"><table><thead><tr><th>Kept</th><th>Merged in</th></tr></thead><tbody id="dupes"></tbody></table></div></div>
+    </div>
+    <div class="block own"><h2>Use your own files</h2>
+      <p>Pick all five CSV files at once. They are read in this browser and sent nowhere. Points, reps and targets come from <code>config.json</code>.</p>
+      <table class="stack"><thead><tr><th>File</th><th>Columns it needs</th></tr></thead><tbody id="cols"></tbody></table>
+      <div class="filters"><label>CSV files <input type="file" id="files" accept=".csv,text/csv" multiple></label><button type="button" id="sample" class="quiet" hidden>Back to sample data</button></div>
+      <p id="filemsg" role="status"></p></div>
+  </section>
+</main>
+
+<dialog id="card" aria-labelledby="k-name"><form method="dialog"><button class="quiet" id="k-close">Close</button></form><div id="k-body"></div></dialog>
+<div id="tip" role="status" hidden></div>
+<footer><p>Built with plain JavaScript. The same scoring code runs in the browser and from the command line.</p></footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

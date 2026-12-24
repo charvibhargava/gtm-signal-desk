@@ -1,0 +1,337 @@
+account_id,name,website,segment,region,rooms,software,source,created_on
+A0014,Granite Inn,graniteinn.example,Boutique hotel,Asia,61,Other system,Outbound,2025-09-29
+A0033,Monsoon Quarters,monsoonquarters.example,Serviced apartments,Europe,112,Connected partner,Outbound,2025-10-02
+A0002,Hazel Collection,hazelcollection.example,Hotel group,,171,Connected partner,Inbound,2025-10-05
+A0197,Jasmine Hospitality,jasminehospitality.example,Hotel group,Asia,413,Other system,Outbound,2025-10-05
+A0286,Lotus Courtyard,lotuscourtyard.example,Boutique hotel,Asia,86,Connected partner,Referral,2025-10-05
+A0064,Lantern Lodge,lanternlodge.example,boutique,Europe,64,Spreadsheets,Inbound,2025-10-06
+A0010,Driftwood Homestay,driftwoodhomestay.example,Homestay,Americas,14,Other system,Outbound,2025-10-12
+A0180,Pebble Courtyard,pebblecourtyard.example,Boutique hotel,Americas,33,Connected partner,Partner,2025-10-12
+A0311,Harbour Collection,harbourcollection.example,Hotel group,Asia,86,Connected partner,Outbound,2025-10-12
+A0159,Monsoon Cottage,monsooncottage.example,Homestay,Americas,3,Other system,Referral,2025-10-13
+A0087,Sandstone House,sandstonehouse.example,Boutique hotel,Americas,44,Other system,Outbound,2025-10-14
+A0059,Indigo Cottage,indigocottage.example,Homestay,EU,4,Spreadsheets,Partner,2025-10-15
+A0085,Quartz Inn,quartzinn.example,boutique,Europe,73,Other system,Outbound,2025-10-16
+A0269,Alder Courtyard,aldercourtyard.example,Boutique hotel,Americas,82,Connected partner,Outbound,2025-10-16
+A0293,Rosewood Residences,rosewoodresidences.example,Serviced apartments,Europe,85,Spreadsheets,Outbound,2025-10-18
+A0027,Walnut Cottage,walnutcottage.example,home stay,Europe,7,Other system,Partner,2025-10-20
+A0049,Birch Cottage,birchcottage.example,Homestay,Europe,10,Connected partner,Outbound,2025-10-21
+A0093,Falcon Hotels,falconhotels.example,Hotel group,Asia,365,Other system,Partner,2025-10-22
+A0101,Granite Suites,granitesuites.example,Serviced apartments,Europe,27,Connected partner,Inbound,2025-10-23
+A0191,Velvet Hotels,velvethotels.example,Hotel group,,310,Other system,Outbound,2025-10-24
+A0185,Orchard Cottage,orchardcottage.example,home stay,Americas,9,Connected partner,Outbound,2025-10-26
+A0119,Hazel Retreat,hazelretreat.example,Homestay,Americas,13,Connected partner,Outbound,2025-10-28
+A0245,Copper Inn,copperinn.example,Boutique hotel,Asia,77,Other system,Inbound,2025-10-28
+A0067,Poppy Courtyard,poppycourtyard.example,Boutique hotel,Americas,,Connected partner,Outbound,2025-10-30
+A0215,Saffron Courtyard,saffroncourtyard.example,Boutique hotel,Europe,37,Connected partner,Partner,2025-10-30
+A0069,Zephyr House,zephyrhouse.example,boutique,Americas,63,Other system,Outbound,2025-11-03
+A0312,Maple Lodge,maplelodge.example,Boutique hotel,Asia,28,Connected partner,Partner,2025-11-04
+A0042,Cedar Residences,cedarresidences.example,Serviced apartments,Americas,68,Other system,Outbound,2025-11-05
+A0188,Larkspur Lodge,larkspurlodge.example,boutique,Europe,43,Other system,Inbound,2025-11-05
+A0030,Thistle Lodge,thistlelodge.example,Boutique hotel,Europe,17,Spreadsheets,Inbound,2025-11-08
+A0037,Ivory Collection,ivorycollection.example,Hotel group,Europe,350,Connected partner,Inbound,2025-11-10
+A0143,Verbena Suites,verbenasuites.example,Serviced apartments,Europe,59,Connected partner,Outbound,2025-11-16
+A0239,Opal Courtyard,opalcourtyard.example,Boutique hotel,Europe,41,Connected partner,Outbound,2025-11-16
+A0307,Velvet Courtyard,velvetcourtyard.example,Boutique hotel,Americas,41,Spreadsheets,Inbound,2025-11-16
+A9007,MAPLE LODGE,https://www.maplelodge.example/,Boutique hotel,,,Connected partner,Partner,2025-11-17
+A0043,Meadow Quarters,meadowquarters.example,Serviced apartments,Asia,95,Connected partner,Outbound,2025-11-18
+A0151,Verbena Retreat,verbenaretreat.example,Homestay,APAC,7,Other system,Inbound,2025-11-18
+A0194,Pebble Lodge,pebblelodge.example,boutique,Europe,89,Spreadsheets,Outbound,2025-11-19
+A0141,Saffron Suites,saffronsuites.example,Serviced apartments,Europe,62,Connected partner,Inbound,2025-11-23
+A0137,Cinder Retreat,cinderretreat.example,Homestay,Americas,8,Spreadsheets,Outbound,2025-11-24
+A0250,Walnut Hotels,walnuthotels.example,Hotel group,Americas,354,Other system,Inbound,2025-11-25
+A0271,Cinder Inn,cinderinn.example,Boutique hotel,Europe,56,Connected partner,Outbound,2025-11-27
+A0034,Poppy House,poppyhouse.example,Boutique hotel,Americas,81,Other system,Inbound,2025-11-28
+A0282,Saffron House,saffronhouse.example,Boutique hotel,Europe,68,Connected partner,Outbound,2025-11-28
+A0127,Driftwood Cottage,driftwoodcottage.example,Homestay,Europe,9,Spreadsheets,Outbound,2025-11-30
+A0121,Birch Courtyard,birchcourtyard.example,Boutique hotel,EU,37,Other system,Inbound,2025-12-02
+A0220,Saffron Hotels,saffronhotels.example,group,Americas,184,Spreadsheets,Partner,2025-12-02
+A0253,Teak Courtyard,teakcourtyard.example,Boutique hotel,Europe,48,Other system,Inbound,2025-12-02
+A0301,Larkspur Suites,larkspursuites.example,Serviced apartments,Asia,33,Other system,Inbound,2025-12-03
+A0314,Nutmeg Homestay,nutmeghomestay.example,Homestay,Asia,3,Connected partner,Outbound,2025-12-04
+A0229,Copper Retreat,copperretreat.example,home stay,Americas,7,Other system,Inbound,2025-12-05
+A0077,Kestrel Inn,kestrelinn.example,boutique,Europe,76,Connected partner,Outbound,2025-12-06
+A0222,Fennel House,fennelhouse.example,Boutique hotel,Americas,62,Connected partner,Partner,2025-12-06
+A0317,Opal Hotels,opalhotels.example,Hotel group,Asia,343,Other system,Inbound,2025-12-06
+A0005,Hazel Hotels,hazelhotels.example,group,Europe,99,Other system,Outbound,2025-12-07
+A0060,Sandstone Cottage,sandstonecottage.example,Homestay,Europe,7,Spreadsheets,Inbound,2025-12-07
+A0024,Hazel Hospitality,hazelhospitality.example,Hotel group,Europe,316,Connected partner,Outbound,2025-12-09
+A0073,Orchard Collection,orchardcollection.example,group,Asia,137,Other system,Outbound,2025-12-09
+A0091,Cedar Hospitality,cedarhospitality.example,Hotel group,Europe,333,Spreadsheets,Inbound,2025-12-10
+A0262,Juniper Lodge,juniperlodge.example,Boutique hotel,Europe,79,Other system,Outbound,2025-12-12
+A0298,Kestrel Cottage,kestrelcottage.example,Homestay,Europe,6,Other system,Outbound,2025-12-12
+A0302,Poppy Suites,poppysuites.example,Serviced apartments,Europe,,Spreadsheets,Outbound,2025-12-12
+A0315,Orchard Residences,orchardresidences.example,Serviced Apts,Asia,88,Other system,Outbound,2025-12-12
+A0039,Bramble Cottage,bramblecottage.example,Homestay,Europe,12,Other system,Referral,2025-12-13
+A0172,Mango Cottage,mangocottage.example,Homestay,EU,3,Other system,Outbound,2025-12-13
+A0209,Marble Residences,marbleresidences.example,Serviced apartments,Europe,95,Connected partner,Referral,2025-12-13
+A0008,Thistle Inn,thistleinn.example,Boutique hotel,Europe,47,Other system,Inbound,2025-12-14
+A0233,Larkspur Cottage,larkspurcottage.example,Homestay,Asia,8,Connected partner,Inbound,2025-12-19
+A0052,Cinder Suites,cindersuites.example,Serviced apartments,Asia,95,Spreadsheets,Referral,2025-12-20
+A0012,Alder Retreat,alderretreat.example,Homestay,Americas,13,Spreadsheets,Partner,2025-12-22
+A0126,Heron Quarters,heronquarters.example,Serviced apartments,Asia,43,Spreadsheets,Outbound,2025-12-24
+A0252,Alder Suites,aldersuites.example,Serviced apartments,,104,Connected partner,Outbound,2025-12-24
+A0155,Velvet Collection,velvetcollection.example,Hotel group,Asia,230,Other system,Outbound,2025-12-25
+A0148,Amber Homestay,amberhomestay.example,Homestay,Americas,8,Other system,Outbound,2025-12-26
+A0247,Verbena House,verbenahouse.example,Boutique hotel,Americas,83,Other system,Inbound,2025-12-26
+A0032,Thistle Retreat,thistleretreat.example,Homestay,Americas,12,Other system,Outbound,2025-12-27
+A9009,velvet courtyard,http://velvetcourtyard.example/rooms,Boutique hotel,,,Spreadsheets,Inbound,2025-12-28
+A0083,Lotus Quarters,lotusquarters.example,Serviced apartments,Europe,89,Connected partner,Referral,2025-12-29
+A0316,Fennel Inn,fennelinn.example,Boutique hotel,Europe,79,Other system,Inbound,2025-12-29
+A0150,Clover Courtyard,clovercourtyard.example,Boutique hotel,Europe,27,Other system,Referral,2025-12-30
+A0071,Basalt Homestay,basalthomestay.example,Homestay,Europe,10,Other system,Outbound,2025-12-31
+A0139,Acacia Cottage,acaciacottage.example,Homestay,Asia,10,Other system,Inbound,2026-01-03
+A0193,Kestrel Retreat,kestrelretreat.example,Homestay,Europe,,Connected partner,Partner,2026-01-04
+A0157,Coral Lodge,corallodge.example,Boutique hotel,Americas,54,Spreadsheets,Inbound,2026-01-05
+A0210,Poppy Quarters,poppyquarters.example,Serviced apartments,Europe,114,Spreadsheets,Inbound,2026-01-05
+A0162,Lantern Residences,lanternresidences.example,Serviced apartments,EU,94,Connected partner,Inbound,2026-01-06
+A0118,Sparrow Quarters,sparrowquarters.example,Serviced apartments,Asia,18,Other system,Inbound,2026-01-07
+A0170,Nutmeg Quarters,nutmegquarters.example,Serviced apartments,Americas,71,Other system,Inbound,2026-01-08
+A0257,Harbour Hotels,harbourhotels.example,Hotel group,,114,Other system,Referral,2026-01-08
+A0062,Harbour Lodge,harbourlodge.example,boutique,Europe,34,Other system,Inbound,2026-01-10
+A0203,Indigo Retreat,indigoretreat.example,Homestay,Americas,14,Other system,Outbound,2026-01-11
+A0187,Ivory Suites,ivorysuites.example,Serviced apartments,Asia,88,Connected partner,Outbound,2026-01-16
+A0212,Teak Hotels,teakhotels.example,Hotel group,Americas,275,Other system,Inbound,2026-01-22
+A0289,Bramble Hotels,bramblehotels.example,Hotel group,Europe,280,Spreadsheets,Inbound,2026-01-23
+A0016,Coral Quarters,coralquarters.example,Serviced apartments,Americas,,Connected partner,Outbound,2026-01-24
+A9001,Amber Homestay Ltd,http://amberhomestay.example/rooms,Homestay,,,Other system,Outbound,2026-01-24
+A0078,Ivory Inn,ivoryinn.example,boutique,Americas,,Other system,Outbound,2026-01-25
+A0129,Rosewood Homestay,rosewoodhomestay.example,home stay,US,3,Other system,Inbound,2026-01-25
+A0279,Coral Cottage,coralcottage.example,Homestay,Asia,,Connected partner,Referral,2026-01-25
+A0287,Coral House,coralhouse.example,Boutique hotel,Asia,23,Other system,Partner,2026-01-25
+A0111,Poppy Inn,poppyinn.example,Boutique hotel,Europe,88,Other system,Outbound,2026-01-31
+A0160,Zephyr Lodge,zephyrlodge.example,Boutique hotel,Europe,85,Other system,Outbound,2026-01-31
+A0189,Driftwood Retreat,driftwoodretreat.example,Homestay,Europe,14,Spreadsheets,Outbound,2026-02-01
+A0240,Coral Hospitality,coralhospitality.example,Hotel group,Americas,102,Other system,Partner,2026-02-01
+A0065,Quartz Hospitality,quartzhospitality.example,Hotel group,Asia,269,Spreadsheets,Inbound,2026-02-02
+A0274,Coral Collection,coralcollection.example,Hotel group,Europe,162,Other system,Inbound,2026-02-02
+A0218,Copper Residences,copperresidences.example,Serviced apartments,Americas,88,Spreadsheets,Partner,2026-02-04
+A0022,Tamarind Lodge,tamarindlodge.example,Boutique hotel,Europe,40,Other system,Partner,2026-02-07
+A0280,Rosewood Collection,rosewoodcollection.example,Hotel group,Asia,,Other system,Inbound,2026-02-07
+A0079,Lotus Residences,lotusresidences.example,Serviced apartments,Asia,52,Spreadsheets,Outbound,2026-02-08
+A0081,Birch House,birchhouse.example,Boutique hotel,Europe,28,Other system,Outbound,2026-02-08
+A0281,Cedar Homestay,cedarhomestay.example,Homestay,US,4,Spreadsheets,Outbound,2026-02-10
+A0142,Fennel Hotels,fennelhotels.example,Hotel group,Americas,248,Connected partner,Referral,2026-02-11
+A0183,Cedar House,cedarhouse.example,Boutique hotel,Europe,84,Other system,Inbound,2026-02-12
+A0072,Basalt Cottage,basaltcottage.example,Homestay,Americas,4,Spreadsheets,Inbound,2026-02-14
+A0217,Quartz Hotels,quartzhotels.example,Hotel group,Asia,,Connected partner,Inbound,2026-02-14
+A9015,IVORY SUITES,https://www.ivorysuites.example/,Serviced apartments,,,Connected partner,Outbound,2026-02-16
+A0201,Marble House,marblehouse.example,Boutique hotel,Asia,33,Other system,Outbound,2026-02-17
+A0103,Sandstone Residences,sandstoneresidences.example,Serviced apartments,Americas,118,Other system,Outbound,2026-02-18
+A0178,Sparrow Inn,sparrowinn.example,Boutique hotel,Europe,32,Spreadsheets,Referral,2026-02-21
+A0214,Alder House,alderhouse.example,Boutique hotel,Europe,,Connected partner,Referral,2026-02-21
+A9002,LOTUS RESIDENCES,WWW.lotusresidences.example,Serviced apartments,,,Spreadsheets,Outbound,2026-02-21
+A9008,Cedar House Ltd,https://www.cedarhouse.example/,Boutique hotel,,,Other system,Inbound,2026-02-21
+A0232,Amber Cottage,ambercottage.example,Homestay,Asia,13,Other system,Inbound,2026-02-22
+A0207,Velvet Cottage,velvetcottage.example,Homestay,Europe,3,Spreadsheets,Outbound,2026-02-24
+A0053,Copper Homestay,copperhomestay.example,Homestay,Europe,10,Connected partner,Partner,2026-02-25
+A0125,Quartz Homestay,quartzhomestay.example,Homestay,Europe,3,Other system,Partner,2026-02-25
+A0131,Birch Lodge,birchlodge.example,Boutique hotel,Asia,81,Connected partner,Outbound,2026-02-26
+A0263,Orchard Homestay,orchardhomestay.example,Homestay,Europe,6,Connected partner,Inbound,2026-02-27
+A0273,Rosewood Lodge,rosewoodlodge.example,Boutique hotel,Asia,78,Other system,Outbound,2026-02-27
+A0291,Granite Courtyard,granitecourtyard.example,Boutique hotel,,,Connected partner,Outbound,2026-02-28
+A0306,Ivory House,ivoryhouse.example,Boutique hotel,Americas,65,Connected partner,Referral,2026-03-03
+A0297,Mango Inn,mangoinn.example,Boutique hotel,Americas,,Other system,Inbound,2026-03-05
+A0167,Umber Cottage,umbercottage.example,Homestay,Asia,8,Spreadsheets,Outbound,2026-03-06
+A0019,Saffron Collection,saffroncollection.example,Hotel group,Americas,259,Connected partner,Inbound,2026-03-07
+A0023,Amber Residences,amberresidences.example,Serviced apartments,Europe,,Other system,Inbound,2026-03-07
+A0181,Willow Courtyard,willowcourtyard.example,Boutique hotel,US,,Spreadsheets,Outbound,2026-03-10
+A9013,UMBER COTTAGE,https://www.umbercottage.example/,Homestay,,,Spreadsheets,Outbound,2026-03-14
+A0009,Heron Retreat,heronretreat.example,Homestay,Americas,11,Other system,Referral,2026-03-15
+A0021,Umber Lodge,umberlodge.example,boutique,Europe,51,Connected partner,Referral,2026-03-15
+A0154,Ivory Cottage,ivorycottage.example,Homestay,EU,3,Other system,Inbound,2026-03-16
+A0244,Harbour House,harbourhouse.example,Boutique hotel,Asia,72,Spreadsheets,Inbound,2026-03-16
+A0186,Driftwood House,driftwoodhouse.example,boutique,Americas,60,Spreadsheets,Outbound,2026-03-18
+A0017,Indigo Lodge,indigolodge.example,Boutique hotel,Americas,64,Spreadsheets,Partner,2026-03-19
+A0040,Meadow Cottage,meadowcottage.example,Homestay,Europe,8,Connected partner,Inbound,2026-03-19
+A0173,Quartz Residences,quartzresidences.example,Serviced apartments,Asia,56,Spreadsheets,Inbound,2026-03-19
+A0268,Pebble House,pebblehouse.example,boutique,Europe,68,Spreadsheets,Partner,2026-03-21
+A0249,Maple Hotels,maplehotels.example,Hotel group,Asia,356,Spreadsheets,Inbound,2026-03-23
+A0265,Falcon Cottage,falconcottage.example,Homestay,Asia,8,Connected partner,Outbound,2026-03-24
+A9003,CORAL HOSPITALITY,WWW.coralhospitality.example,Hotel group,,,Other system,Partner,2026-03-24
+A0149,Tamarind Inn,tamarindinn.example,Boutique hotel,EU,26,Other system,Referral,2026-03-25
+A0174,Copper Cottage,coppercottage.example,Homestay,EU,9,Spreadsheets,Partner,2026-03-27
+A0292,Sandstone Inn,sandstoneinn.example,Boutique hotel,Asia,83,Spreadsheets,Outbound,2026-03-28
+A0294,Larkspur Homestay,larkspurhomestay.example,Homestay,Europe,4,Spreadsheets,Referral,2026-03-29
+A0095,Clover Cottage,clovercottage.example,Homestay,Americas,9,Spreadsheets,Outbound,2026-03-30
+A0278,Basalt Retreat,basaltretreat.example,home stay,Europe,5,Connected partner,Partner,2026-04-05
+A0208,Verbena Inn,verbenainn.example,Boutique hotel,Europe,37,Other system,Outbound,2026-04-07
+A0211,Zephyr Cottage,zephyrcottage.example,Homestay,Europe,6,Other system,Referral,2026-04-07
+A0114,Monsoon Residences,monsoonresidences.example,Serviced apartments,Asia,69,Connected partner,Partner,2026-04-08
+A0130,Juniper Inn,juniperinn.example,boutique,Europe,22,Spreadsheets,Partner,2026-04-08
+A0260,Quartz House,quartzhouse.example,Boutique hotel,Europe,69,Spreadsheets,Partner,2026-04-08
+A0228,Bramble Retreat,brambleretreat.example,Homestay,Europe,9,Other system,Outbound,2026-04-10
+A9006,UMBER LODGE,http://umberlodge.example/rooms,Boutique hotel,,,Connected partner,Referral,2026-04-10
+A0096,Monsoon Homestay,monsoonhomestay.example,Homestay,Asia,14,Connected partner,Inbound,2026-04-11
+A0320,Rosewood Retreat,rosewoodretreat.example,Homestay,Asia,5,Other system,Inbound,2026-04-12
+A0054,Meadow Courtyard,meadowcourtyard.example,boutique,Europe,62,Spreadsheets,Partner,2026-04-14
+A0153,Monsoon Retreat,monsoonretreat.example,Homestay,US,12,Other system,Partner,2026-04-14
+A0237,Pebble Retreat,pebbleretreat.example,Homestay,Asia,3,Connected partner,Outbound,2026-04-14
+A0303,Lantern Retreat,lanternretreat.example,Homestay,Asia,10,Spreadsheets,Referral,2026-04-14
+A9014,willow courtyard,https://www.willowcourtyard.example/,Boutique hotel,,,Spreadsheets,Outbound,2026-04-16
+A0003,Saffron Retreat,saffronretreat.example,home stay,Americas,6,Other system,Inbound,2026-04-18
+A0046,Willow Hotels,willowhotels.example,Hotel group,Americas,203,Connected partner,Partner,2026-04-19
+A0234,Teak Inn,teakinn.example,boutique,Asia,72,Connected partner,Inbound,2026-04-19
+A0001,Maple Inn,mapleinn.example,Boutique hotel,Asia,77,Spreadsheets,Partner,2026-04-20
+A0115,Kestrel Courtyard,kestrelcourtyard.example,Boutique hotel,Europe,49,Connected partner,Outbound,2026-04-20
+A0192,Mango Hotels,mangohotels.example,Hotel group,APAC,178,Connected partner,Inbound,2026-04-20
+A0238,Hazel House,hazelhouse.example,Boutique hotel,Europe,71,Connected partner,Outbound,2026-04-20
+A0213,Verbena Lodge,verbenalodge.example,Boutique hotel,US,82,Connected partner,Inbound,2026-04-22
+A0146,Harbour Retreat,harbourretreat.example,Homestay,Asia,12,Spreadsheets,Referral,2026-04-23
+A0235,Quartz Courtyard,quartzcourtyard.example,Boutique hotel,Europe,49,Spreadsheets,Inbound,2026-04-26
+A0045,Birch Retreat,birchretreat.example,home stay,Asia,10,Connected partner,Referral,2026-04-28
+A0145,Zephyr Courtyard,zephyrcourtyard.example,Boutique hotel,Asia,58,Spreadsheets,Inbound,2026-05-04
+A0025,Monsoon House,monsoonhouse.example,boutique,Europe,62,Other system,Outbound,2026-05-05
+A0102,Quartz Lodge,quartzlodge.example,Boutique hotel,Europe,56,Other system,Outbound,2026-05-06
+A0295,Zephyr Suites,zephyrsuites.example,Serviced apartments,Asia,112,Connected partner,Inbound,2026-05-07
+A0236,Clover Inn,cloverinn.example,Boutique hotel,Asia,45,Spreadsheets,Outbound,2026-05-08
+A0089,Cedar Courtyard,cedarcourtyard.example,Boutique hotel,Europe,16,Other system,Outbound,2026-05-09
+A0120,Granite Cottage,granitecottage.example,Homestay,APAC,5,Other system,Outbound,2026-05-10
+A0299,Sparrow Hotels,sparrowhotels.example,Hotel group,Europe,258,Other system,Outbound,2026-05-10
+A0258,Opal Lodge,opallodge.example,boutique,APAC,46,Connected partner,Outbound,2026-05-11
+A0226,Lotus Retreat,lotusretreat.example,Homestay,EU,5,Spreadsheets,Partner,2026-05-12
+A0055,Mango House,mangohouse.example,Boutique hotel,EU,,Spreadsheets,Outbound,2026-05-13
+A0225,Pebble Homestay,pebblehomestay.example,Homestay,EU,12,Connected partner,Outbound,2026-05-13
+A0007,Driftwood Quarters,driftwoodquarters.example,Serviced apartments,Americas,119,Spreadsheets,Outbound,2026-05-16
+A0123,Thistle Residences,thistleresidences.example,Serviced apartments,Asia,21,Spreadsheets,Outbound,2026-05-16
+A0305,Saffron Inn,saffroninn.example,Boutique hotel,Asia,73,Other system,Partner,2026-05-18
+A0107,Teak Residences,teakresidences.example,Serviced apartments,,52,Other system,Outbound,2026-05-19
+A0084,Umber Homestay,umberhomestay.example,Homestay,US,11,Connected partner,Partner,2026-05-20
+A0196,Clover Hospitality,cloverhospitality.example,Hotel group,Europe,320,Spreadsheets,Outbound,2026-05-20
+A0168,Nutmeg Inn,nutmeginn.example,Boutique hotel,EU,24,Connected partner,Inbound,2026-05-21
+A0200,Cinder Lodge,cinderlodge.example,Boutique hotel,Americas,61,Other system,Partner,2026-05-25
+A0061,Velvet Inn,velvetinn.example,Boutique hotel,Europe,20,Spreadsheets,Referral,2026-05-27
+A0110,Nutmeg Collection,nutmegcollection.example,Hotel group,Americas,345,Connected partner,Outbound,2026-06-03
+A0259,Poppy Collection,poppycollection.example,Hotel group,Asia,404,Other system,Partner,2026-06-03
+A0270,Juniper Courtyard,junipercourtyard.example,Boutique hotel,Europe,65,Other system,Referral,2026-06-04
+A0038,Verbena Cottage,verbenacottage.example,Homestay,Europe,12,Other system,Partner,2026-06-06
+A0099,Mango Lodge,mangolodge.example,Boutique hotel,EU,20,Connected partner,Referral,2026-06-06
+A0104,Maple Quarters,maplequarters.example,Serviced apartments,APAC,63,Spreadsheets,Referral,2026-06-06
+A0020,Velvet Retreat,velvetretreat.example,Homestay,EU,12,Connected partner,Outbound,2026-06-07
+A0133,Orchard Suites,orchardsuites.example,Serviced apartments,Americas,97,Connected partner,Outbound,2026-06-08
+A9004,saffron inn,WWW.saffroninn.example,Boutique hotel,,,Other system,Partner,2026-06-08
+A0082,Lantern Quarters,lanternquarters.example,Serviced Apts,EU,111,Connected partner,Referral,2026-06-10
+A0135,Indigo Collection,indigocollection.example,Hotel group,Americas,302,Spreadsheets,Inbound,2026-06-11
+A0318,Opal House,opalhouse.example,Boutique hotel,Americas,81,Connected partner,Outbound,2026-06-13
+A0070,Thistle House,thistlehouse.example,Boutique hotel,Americas,24,Connected partner,Outbound,2026-06-15
+A0132,Tamarind House,tamarindhouse.example,Boutique hotel,Americas,36,Other system,Inbound,2026-06-15
+A0124,Lotus Lodge,lotuslodge.example,Boutique hotel,Americas,23,Other system,Inbound,2026-06-16
+A0272,Granite Hotels,granitehotels.example,Hotel group,Asia,70,Other system,Outbound,2026-06-21
+A0243,Willow Suites,willowsuites.example,Serviced apartments,Asia,,Other system,Outbound,2026-06-22
+A0029,Ivory Retreat,ivoryretreat.example,Homestay,Asia,6,Other system,Outbound,2026-06-23
+A0109,Meadow Inn,meadowinn.example,boutique,Europe,78,Spreadsheets,Outbound,2026-06-23
+A0308,Mango Retreat,mangoretreat.example,Homestay,EU,14,Spreadsheets,Inbound,2026-06-23
+A0028,Poppy Retreat,poppyretreat.example,Homestay,Americas,,Spreadsheets,Referral,2026-06-24
+A0004,Lotus Suites,lotussuites.example,Serviced Apts,US,72,Spreadsheets,Inbound,2026-06-26
+A0275,Heron Courtyard,heroncourtyard.example,Boutique hotel,Americas,78,Other system,Outbound,2026-06-27
+A0140,Alder Quarters,alderquarters.example,Serviced apartments,Europe,59,Other system,Partner,2026-07-02
+A0066,Quartz Collection,quartzcollection.example,Hotel group,Europe,232,Connected partner,Inbound,2026-07-03
+A0267,Maple Residences,mapleresidences.example,Serviced apartments,Asia,74,Spreadsheets,Referral,2026-07-03
+A0076,Lotus House,lotushouse.example,boutique,Asia,49,Connected partner,Partner,2026-07-04
+A0105,Marble Inn,marbleinn.example,Boutique hotel,Asia,88,Connected partner,Partner,2026-07-04
+A0058,Heron Inn,heroninn.example,Boutique hotel,Asia,36,Connected partner,Outbound,2026-07-05
+A0075,Umber Residences,umberresidences.example,Serviced Apts,Americas,49,Connected partner,Inbound,2026-07-05
+A0011,Orchard Courtyard,orchardcourtyard.example,Boutique hotel,Europe,42,Spreadsheets,Outbound,2026-07-06
+A0035,Walnut Courtyard,walnutcourtyard.example,Boutique hotel,Asia,63,Other system,Outbound,2026-07-06
+A0241,Meadow Residences,meadowresidences.example,Serviced apartments,Americas,24,Connected partner,Inbound,2026-07-08
+A0206,Walnut Quarters,walnutquarters.example,Serviced apartments,EU,98,Connected partner,Inbound,2026-07-11
+A0224,Teak Hospitality,teakhospitality.example,Hotel group,APAC,,Other system,Outbound,2026-07-12
+A0015,Granite Lodge,granitelodge.example,boutique,Asia,18,Connected partner,Outbound,2026-07-13
+A0202,Coral Retreat,coralretreat.example,Homestay,Asia,12,Other system,Outbound,2026-07-14
+A0094,Poppy Homestay,poppyhomestay.example,home stay,Asia,10,Other system,Outbound,2026-07-15
+A0013,Willow House,willowhouse.example,boutique,Europe,26,Connected partner,Inbound,2026-07-16
+A0147,Poppy Lodge,poppylodge.example,Boutique hotel,Asia,33,Connected partner,Inbound,2026-07-17
+A0199,Marble Homestay,marblehomestay.example,Homestay,APAC,3,Connected partner,Outbound,2026-07-17
+A0108,Bramble Lodge,bramblelodge.example,Boutique hotel,Americas,63,Other system,Outbound,2026-07-18
+A0116,Kestrel House,kestrelhouse.example,Boutique hotel,Asia,21,Other system,Outbound,2026-07-19
+A0179,Bramble Courtyard,bramblecourtyard.example,Boutique hotel,Europe,35,Spreadsheets,Inbound,2026-07-20
+A0166,Amber House,amberhouse.example,Boutique hotel,Europe,40,Connected partner,Outbound,2026-07-21
+A0112,Bramble House,bramblehouse.example,Boutique hotel,US,43,Other system,Partner,2026-07-22
+A0138,Falcon Lodge,falconlodge.example,Boutique hotel,Europe,16,Other system,Outbound,2026-07-24
+A0190,Heron Suites,heronsuites.example,Serviced apartments,Europe,35,Other system,Inbound,2026-07-25
+A0068,Basalt Suites,basaltsuites.example,Serviced apartments,Europe,112,Other system,Inbound,2026-07-27
+A0221,Coral Residences,coralresidences.example,Serviced apartments,Europe,101,Connected partner,Partner,2026-07-27
+A0264,Basalt Courtyard,basaltcourtyard.example,Boutique hotel,Asia,52,Other system,Inbound,2026-07-27
+A0242,Opal Homestay,opalhomestay.example,Homestay,Asia,13,Connected partner,Inbound,2026-07-28
+A0161,Clover Homestay,cloverhomestay.example,Homestay,Europe,5,Spreadsheets,Inbound,2026-07-29
+A0031,Birch Homestay,birchhomestay.example,Homestay,,11,Connected partner,Referral,2026-07-30
+A0074,Lantern House,lanternhouse.example,Boutique hotel,Europe,87,Connected partner,Inbound,2026-07-31
+A0256,Bramble Residences,brambleresidences.example,Serviced apartments,Europe,61,Connected partner,Partner,2026-07-31
+A0092,Zephyr Hospitality,zephyrhospitality.example,Hotel group,Europe,124,Other system,Outbound,2026-08-02
+A0171,Nutmeg Lodge,nutmeglodge.example,Boutique hotel,Asia,54,Spreadsheets,Referral,2026-08-02
+A0098,Larkspur Quarters,larkspurquarters.example,Serviced apartments,APAC,47,Connected partner,Partner,2026-08-07
+A0106,Jasmine Lodge,jasminelodge.example,Boutique hotel,Asia,34,Other system,Inbound,2026-08-07
+A9005,UMBER RESIDENCES,WWW.umberresidences.example,Serviced apartments,,,Connected partner,Inbound,2026-08-08
+A0136,Sparrow Lodge,sparrowlodge.example,Boutique hotel,Americas,,Other system,Outbound,2026-08-11
+A9010,basalt suites,http://basaltsuites.example/rooms,Serviced apartments,,,Other system,Inbound,2026-08-15
+A0048,Monsoon Courtyard,monsooncourtyard.example,Boutique hotel,Americas,82,Connected partner,Outbound,2026-08-16
+A0050,Driftwood Courtyard,driftwoodcourtyard.example,Boutique hotel,Americas,73,Spreadsheets,Inbound,2026-08-17
+A0313,Poppy Hotels,poppyhotels.example,group,Europe,282,Connected partner,Outbound,2026-08-17
+A0080,Bramble Collection,bramblecollection.example,Hotel group,Europe,369,Connected partner,Inbound,2026-08-19
+A0152,Amber Inn,amberinn.example,Boutique hotel,Americas,53,Connected partner,Inbound,2026-08-20
+A0134,Kestrel Suites,kestrelsuites.example,Serviced apartments,Europe,25,Other system,Partner,2026-08-23
+A0158,Opal Inn,opalinn.example,Boutique hotel,Americas,49,Spreadsheets,Partner,2026-08-23
+A0063,Verbena Hotels,verbenahotels.example,Hotel group,APAC,415,Other system,Partner,2026-08-25
+A0090,Umber Hotels,umberhotels.example,Hotel group,Europe,258,Other system,Outbound,2026-08-25
+A0056,Acacia Suites,acaciasuites.example,Serviced apartments,Americas,31,Spreadsheets,Outbound,2026-08-28
+A0277,Jasmine Courtyard,jasminecourtyard.example,boutique,Americas,30,Connected partner,Inbound,2026-08-28
+A0006,Rosewood Courtyard,rosewoodcourtyard.example,Boutique hotel,Europe,87,Other system,Partner,2026-08-29
+A0100,Ivory Lodge,ivorylodge.example,Boutique hotel,Europe,85,Connected partner,Outbound,2026-08-29
+A0176,Kestrel Lodge,kestrellodge.example,Boutique hotel,Americas,33,Connected partner,Referral,2026-08-29
+A0195,Harbour Courtyard,harbourcourtyard.example,Boutique hotel,Americas,32,Other system,Outbound,2026-08-30
+A0163,Umber Quarters,umberquarters.example,Serviced apartments,Asia,107,Other system,Outbound,2026-08-31
+A0175,Cedar Suites,cedarsuites.example,Serviced apartments,Europe,80,Other system,Outbound,2026-08-31
+A0177,Teak House,teakhouse.example,Boutique hotel,Asia,24,Connected partner,Inbound,2026-09-01
+A0057,Heron Homestay,heronhomestay.example,Homestay,Europe,13,Spreadsheets,Outbound,2026-09-02
+A0204,Orchard Quarters,orchardquarters.example,Serviced apartments,Europe,45,Spreadsheets,Outbound,2026-09-05
+A0041,Indigo Courtyard,indigocourtyard.example,Boutique hotel,Asia,48,Spreadsheets,Inbound,2026-09-06
+A0117,Harbour Quarters,harbourquarters.example,Serviced apartments,Europe,34,Connected partner,Inbound,2026-09-06
+A0128,Walnut Collection,walnutcollection.example,Hotel group,Europe,405,Spreadsheets,Outbound,2026-09-09
+A0319,Acacia Homestay,acaciahomestay.example,Homestay,Asia,12,Other system,Outbound,2026-09-09
+A0205,Maple Homestay,maplehomestay.example,Homestay,Europe,5,Spreadsheets,Outbound,2026-09-11
+A0310,Tamarind Homestay,tamarindhomestay.example,Homestay,EU,5,Spreadsheets,Outbound,2026-09-14
+A0044,Harbour Inn,harbourinn.example,Boutique hotel,Americas,27,Connected partner,Outbound,2026-09-15
+A0051,Harbour Residences,harbourresidences.example,Serviced apartments,Europe,56,Connected partner,Inbound,2026-09-15
+A0290,Meadow Retreat,meadowretreat.example,home stay,EU,10,Spreadsheets,Referral,2026-09-15
+A0223,Heron Residences,heronresidences.example,Serviced Apts,Asia,29,Other system,Outbound,2026-09-17
+A0284,Juniper House,juniperhouse.example,Boutique hotel,US,38,Spreadsheets,Referral,2026-09-18
+A0113,Coral Courtyard,coralcourtyard.example,Boutique hotel,APAC,84,Other system,Outbound,2026-09-20
+A0300,Pebble Cottage,pebblecottage.example,Homestay,Europe,10,Connected partner,Outbound,2026-09-24
+A0086,Fennel Lodge,fennellodge.example,Boutique hotel,Asia,57,Spreadsheets,Partner,2026-09-26
+A0088,Birch Inn,birchinn.example,Boutique hotel,Europe,85,Spreadsheets,Inbound,2026-09-27
+A0296,Lantern Suites,lanternsuites.example,Serviced apartments,Europe,102,Connected partner,Outbound,2026-09-28
+A0036,Quartz Quarters,quartzquarters.example,Serviced apartments,Europe,93,Connected partner,Referral,2026-09-29
+A0184,Sandstone Retreat,sandstoneretreat.example,Homestay,Americas,9,Other system,Outbound,2026-09-29
+A0266,Acacia Courtyard,acaciacourtyard.example,Boutique hotel,Americas,40,Other system,Referral,2026-09-29
+A9000,nutmeg lodge,https://www.nutmeglodge.example/,Boutique hotel,,,Spreadsheets,Referral,2026-09-29
+A0231,Ivory Residences,ivoryresidences.example,Serviced Apts,Asia,48,Connected partner,Partner,2026-09-30
+A0026,Birch Residences,birchresidences.example,Serviced apartments,Europe,114,Spreadsheets,Outbound,2026-10-02
+A0156,Juniper Hospitality,juniperhospitality.example,Hotel group,,301,Connected partner,Outbound,2026-10-02
+A0097,Amber Retreat,amberretreat.example,Homestay,Asia,13,Spreadsheets,Outbound,2026-10-04
+A0169,Indigo Inn,indigoinn.example,boutique,Europe,86,Spreadsheets,Outbound,2026-10-04
+A0248,Sandstone Quarters,sandstonequarters.example,Serviced apartments,Americas,48,Other system,Outbound,2026-10-06
+A0285,Saffron Cottage,saffroncottage.example,Homestay,US,14,Other system,Inbound,2026-10-06
+A0309,Walnut House,walnuthouse.example,Boutique hotel,Asia,89,Spreadsheets,Inbound,2026-10-07
+A9011,amber inn,WWW.amberinn.example,Boutique hotel,,,Connected partner,Inbound,2026-10-07
+A0018,Falcon Residences,falconresidences.example,Serviced apartments,Americas,67,Spreadsheets,Inbound,2026-10-08
+A0182,Kestrel Collection,kestrelcollection.example,Hotel group,Asia,411,Connected partner,Inbound,2026-10-11
+A0219,Indigo Hospitality,indigohospitality.example,Hotel group,Europe,136,Spreadsheets,Inbound,2026-10-12
+A0216,Kestrel Quarters,kestrelquarters.example,Serviced apartments,Europe,117,Connected partner,Referral,2026-10-13
+A0254,Cedar Inn,cedarinn.example,Boutique hotel,Asia,17,Spreadsheets,Inbound,2026-10-14
+A0164,Falcon House,falconhouse.example,Boutique hotel,Europe,22,Other system,Inbound,2026-10-15
+A0230,Juniper Retreat,juniperretreat.example,Homestay,Americas,13,Other system,Outbound,2026-10-16
+A0246,Jasmine Homestay,jasminehomestay.example,Homestay,Europe,7,Spreadsheets,Inbound,2026-10-16
+A0165,Maple Suites,maplesuites.example,Serviced apartments,Europe,97,Connected partner,Inbound,2026-10-17
+A0047,Acacia Lodge,acacialodge.example,Boutique hotel,Asia,32,Connected partner,Referral,2026-10-18
+A0288,Indigo Homestay,indigohomestay.example,Homestay,Americas,12,Connected partner,Referral,2026-10-19
+A0122,Falcon Quarters,falconquarters.example,Serviced apartments,Asia,22,Other system,Partner,2026-10-20
+A0276,Harbour Homestay,harbourhomestay.example,home stay,Americas,13,Connected partner,Inbound,2026-10-21
+A0251,Rosewood Cottage,rosewoodcottage.example,Homestay,Europe,12,Connected partner,Inbound,2026-10-22
+A0261,Meadow Lodge,meadowlodge.example,boutique,Asia,,Spreadsheets,Inbound,2026-10-22
+A0304,Acacia House,acaciahouse.example,Boutique hotel,Europe,33,Other system,Inbound,2026-10-23
+A0227,Copper Lodge,copperlodge.example,Boutique hotel,Europe,90,Spreadsheets,Inbound,2026-10-24
+A9012,ACACIA LODGE,https://www.acacialodge.example/,Boutique hotel,,,Connected partner,Referral,2026-10-24
+A0144,Ivory Hotels,ivoryhotels.example,Hotel group,Asia,93,Spreadsheets,Outbound,2026-10-26
+A0283,Cinder House,cinderhouse.example,Boutique hotel,Americas,55,Spreadsheets,Inbound,2026-10-27
+A0198,Clover Retreat,cloverretreat.example,Homestay,US,,Connected partner,Outbound,2026-10-31
+A0255,Saffron Residences,saffronresidences.example,Serviced apartments,Europe,72,Connected partner,Outbound,2026-10-31

@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-11-20",
+  "quarter": { "name": "Q4 2026", "start": "2026-10-01", "end": "2026-12-31" },
+  "owners": { "Asia": "Asha", "Europe": "Lena", "Americas": "Marco" },
+  "targets": { "Asha": 75000, "Lena": 95000, "Marco": 70000 },
+  "weights": { "fit": 40, "intent": 40, "engagement": 20 },
+  "tiers": { "A": 65, "B": 45 },
+  "fit": {
+    "segment": { "Hotel group": 35, "Boutique hotel": 30, "Serviced apartments": 25, "Homestay": 10 },
+    "rooms": [ { "min": 80, "points": 30 }, { "min": 30, "points": 25 }, { "min": 12, "points": 15 }, { "min": 0, "points": 5 } ],
+    "software": { "Connected partner": 35, "Other system": 20, "Spreadsheets": 10 }
+  },
+  "signals": {
+    "demo_request": { "label": "Asked for a demo", "points": 70, "halfLife": 14, "opener": "Thanks for asking to see it. Would it help if I set the demo up with {name}'s own room types?" },
+    "pricing_visit": { "label": "Looked at pricing", "points": 35, "halfLife": 10, "opener": "Most hotels {name}'s size ask me the same pricing question: what happens to the fee in low season? Want the short answer?" },
+    "new_property": { "label": "Opened a new property", "points": 45, "halfLife": 45, "opener": "Congratulations on the new property. Do both run from one booking calendar yet, or is someone copying dates across?" },
+    "revenue_hire": { "label": "Hiring a revenue manager", "points": 40, "halfLife": 40, "opener": "I saw {name} is hiring a revenue manager. What is the first thing you want off their plate?" },
+    "software_change": { "label": "Changed booking software", "points": 40, "halfLife": 30, "opener": "Changing booking software is a busy month. Did your direct booking page make it across in one piece?" },
+    "guide_download": { "label": "Downloaded the guide", "points": 15, "halfLife": 21, "opener": "Which part of the direct bookings guide was closest to what {name} is dealing with?" }
+  },
+  "activities": {
+    "meeting": { "points": 60, "halfLife": 45 },
+    "email_reply": { "points": 35, "halfLife": 30 },
+    "call": { "points": 10, "halfLife": 21 },
+    "email_sent": { "points": 0, "halfLife": 1 }
+  },
+  "responseDays": { "A": 1, "B": 5 },
+  "quietDays": 14,
+  "lostCooldownDays": 90,
+  "stageChance": { "Discovery": 0.1, "Demo": 0.25, "Proposal": 0.5, "Negotiation": 0.75 },
+  "aliases": {
+    "segment": { "hotel group": "Hotel group", "group": "Hotel group", "boutique hotel": "Boutique hotel", "boutique": "Boutique hotel", "serviced apartments": "Serviced apartments", "serviced apts": "Serviced apartments", "homestay": "Homestay", "home stay": "Homestay" },
+    "region": { "asia": "Asia", "apac": "Asia", "europe": "Europe", "eu": "Europe", "americas": "Americas", "us": "Americas", "usa": "Americas" }
+  }
+}
