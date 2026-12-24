@@ -4,6 +4,10 @@ A sales dashboard that tells a team who to contact today and why, which deals ar
 
 It starts from messy CRM files and does the cleaning, scoring and forecasting itself.
 
+**[Open the live dashboard](https://charvibhargava.github.io/gtm-signal-desk/)**
+
+[![The Overview page, with four key numbers, sales against plan and a list of what to do first](docs/overview.jpg)](https://charvibhargava.github.io/gtm-signal-desk/)
+
 All data here is invented. The pretend company sells a booking tool to independent hotels.
 
 ## What each page answers
