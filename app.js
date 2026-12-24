@@ -376,7 +376,8 @@
   });
   document.addEventListener('keydown', (e) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d && e.target.id === 'plan') { e.preventDefault(); readDay((readAt ?? now.q.asOf + 1) + d); } });
   document.addEventListener('focusout', (e) => { if (e.target.id === 'plan') hideTip(); });
-  addEventListener('hashchange', () => { if (desk) { render(); scrollTo(0, 0); } });
+  // The browser's Back button can change the page while the side panel is open.
+  addEventListener('hashchange', () => { if (desk) { $('panel').close(); render(); scrollTo(0, 0); } });
 
   // ------------------------------------------------------- 8. Loading the files
   function load(cfg, raw) {
