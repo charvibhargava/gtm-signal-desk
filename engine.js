@@ -17,6 +17,8 @@
   const fromDay = (n) => new Date(n * DAY).toISOString().slice(0, 10);
   const sum = (list, pick) => list.reduce((total, x) => total + pick(x), 0);
 
+  // Reads CSV one character at a time, because a quoted cell can hold commas and
+  // line breaks. Returns one object per row, keyed by the header names.
   function parseCsv(text) {
     const rows = [];
     let row = [], cell = '', quoted = false;
@@ -155,16 +157,21 @@
     };
   }
 
+  // Weighted average of the three parts. Dividing by the total weight keeps the
+  // score between 0 and 100 even when the weights do not add up to 100.
   function combine(p, weights) {
     const total = weights.fit + weights.intent + weights.engagement;
     if (!total) return 0;
     return (p.fit * weights.fit + p.intent * weights.intent + p.engagement * weights.engagement) / total;
   }
+  // Tier A is shown as "High" priority, B as "Medium" and C as "Low".
   const tierOf = (score, tiers) => (score >= tiers.A ? 'A' : score >= tiers.B ? 'B' : 'C');
 
   // Step 3: route. Who should act, and is it late?
   function queue(accounts, config, weights, tiers) {
     const asOf = toDay(config.asOf);
+    // Leave out accounts that a rep is already selling to, customers, and anyone
+    // who said no recently. Contacting them again would look careless.
     return accounts
       .filter((a) => !a.deals.some((d) => d.open || d.stage === 'Won' ||
         (d.stage === 'Lost' && asOf - d.closed < config.lostCooldownDays)))
@@ -173,8 +180,10 @@
         const score = combine(p, weights);
         const tier = tierOf(score, tiers);
         const newest = a.signals.length ? a.signals[0].day : null;
+        // A reply from the customer is not us getting in touch, so it does not count.
         const touch = a.activities.find((x) => x.type !== 'email_reply');
         const lastTouch = touch ? touch.day : null;
+        // Waiting means they showed interest after the last time we contacted them.
         const waiting = newest !== null && (lastTouch === null || lastTouch < newest);
         const limit = config.responseDays[tier];
         let status = 'Watch';
@@ -192,6 +201,7 @@
   function historyParts(deals, config) {
     return deals.filter((d) => !d.open).map((d) => ({ won: d.stage === 'Won', parts: parts(d.account, d.opened, config) }));
   }
+  // Win rate for each tier. A useful score has tier A well above tier B.
   function backtest(history, weights, tiers) {
     const out = { A: { n: 0, won: 0 }, B: { n: 0, won: 0 }, C: { n: 0, won: 0 } };
     for (const h of history) {
@@ -204,6 +214,9 @@
     return { tiers: out, n: history.length, won, rate: history.length ? won / history.length : 0 };
   }
 
+  // Step 5: report. The functions below only count and add up.
+
+  // Plain reasons an open deal may be stuck. An empty list means it looks healthy.
   function risks(deal, config) {
     const asOf = toDay(config.asOf);
     const out = [];
@@ -214,6 +227,13 @@
     return out;
   }
 
+  // Where the quarter stands, for one rep or for 'All'.
+  //   pace          what should be sold by today if sales came in evenly
+  //   forecast      won, plus each open deal times the assumed chance for its stage
+  //   forecastPast  won, plus all open deals times the win rate we really had
+  //   coverage      open deals divided by the target that is left
+  // The two forecasts can disagree. The dashboard leads with forecastPast, because
+  // it rests on results and not on assumptions.
   function quarter(deals, config, owner) {
     const mine = owner === 'All' ? deals : deals.filter((d) => d.owner === owner);
     const asOf = toDay(config.asOf), start = toDay(config.quarter.start), end = toDay(config.quarter.end);
@@ -262,6 +282,8 @@
       .map((name, i) => ({ name, count: reached.filter((s) => s >= i).length }));
   }
 
+  // What each lead source costs and what it brings back. Spend is campaign cost
+  // only. Ratios are null when there is nothing to divide by, never zero.
   function channels(deals, campaigns) {
     const names = [...new Set([...campaigns, ...deals].map((x) => x.source))].filter(Boolean);
     return names.map((source) => {
@@ -299,6 +321,8 @@
       })),
     };
   }
+
+  // Why deals were lost, most common first.
   function lostReasons(deals) {
     const lost = deals.filter((d) => d.stage === 'Lost');
     const count = new Map();
