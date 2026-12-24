@@ -425,7 +425,7 @@
       state.tiers = { ...sample.config.tiers, ...old.tiers };
       load(sample.config, sample.raw);
     } catch (err) {
-      $('note').textContent = `The data did not load (${err.message}). If you opened index.html directly, run "npm start" in this folder and open http://localhost:8080.`;
+      $('note').textContent = `The data did not load (${err.message}). Reload the page to try again. If you opened index.html from a folder, use https://charvibhargava.github.io/gtm-signal-desk/ instead.`;
     }
   })();
 }

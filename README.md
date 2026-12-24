@@ -48,21 +48,20 @@ Interest fades. A pricing visit is worth 35 points on the day, half that after 1
 - It reads files. It is not connected to a live CRM.
 - "Mark as contacted" is saved in your browser only.
 
-## Run it on your computer
+## Try it
 
-You need Python 3 for the local server and Node for the tests (built and tested on version 24). There is nothing else to install.
+Open **https://charvibhargava.github.io/gtm-signal-desk/**. There is nothing to install.
 
-```bash
-npm start
-```
+## Work on the code
 
-Then open http://localhost:8080.
+You need Python 3 for the local preview and Node for the tests (built and tested on version 24). There is nothing else to install.
 
-```bash
-npm test
-```
-
-`npm run report` prints the main numbers in the terminal. `npm run data` rebuilds the sample files.
+| Command | What it does |
+|---|---|
+| `npm start` | Previews the dashboard on your computer, on port 8080 |
+| `npm test` | Runs the tests |
+| `npm run report` | Prints the main numbers in the terminal |
+| `npm run data` | Rebuilds the sample files |
 
 ## Files
 
